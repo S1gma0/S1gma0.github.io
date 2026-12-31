@@ -455,13 +455,6 @@
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/tags/HTML/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://s1gma0.github.io/tags/error/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -469,14 +462,21 @@
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/tags/JavaScript/</loc>
+    <loc>https://s1gma0.github.io/tags/Java/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/tags/Java/</loc>
+    <loc>https://s1gma0.github.io/tags/HTML/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://s1gma0.github.io/tags/JavaScript/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -525,13 +525,6 @@
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/tags/CTFHub/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://s1gma0.github.io/tags/adworld/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -540,6 +533,13 @@
   
   <url>
     <loc>https://s1gma0.github.io/tags/webshell/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://s1gma0.github.io/tags/CTFHub/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -576,13 +576,6 @@
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/categories/HTML/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://s1gma0.github.io/categories/Hexo/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -590,14 +583,21 @@
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/categories/JavaScript/</loc>
+    <loc>https://s1gma0.github.io/categories/Java/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://s1gma0.github.io/categories/Java/</loc>
+    <loc>https://s1gma0.github.io/categories/HTML/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://s1gma0.github.io/categories/JavaScript/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
